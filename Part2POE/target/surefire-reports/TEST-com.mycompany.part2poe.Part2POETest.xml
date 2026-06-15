@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.mycompany.part2poe.Part2POETest" time="0.135" tests="8" errors="7" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Student\Documents\NetBeansProjects\Part2POE\target\test-classes;C:\Users\Student\Documents\NetBeansProjects\Part2POE\target\classes;C:\Users\Student\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.3\junit-jupiter-api-5.10.3.jar;C:\Users\Student\.m2\repository\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;C:\Users\Student\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Student\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.3\junit-jupiter-params-5.10.3.jar;C:\Users\Student\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.3\junit-jupiter-engine-5.10.3.jar;C:\Users\Student\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;C:\Users\Student\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Africa/Johannesburg"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Apache NetBeans\jdk\bin"/>
+    <property name="sun.java.command" value="C:\Users\Student\AppData\Local\Temp\surefire17795053250556912089\surefirebooter-20260612235135991_3.jar C:\Users\Student\AppData\Local\Temp\surefire17795053250556912089 2026-06-12T23-51-35_787-jvmRun1 surefire-20260612235135991_1tmp surefire_0-20260612235135991_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="com.mycompany.part2poe.Part2POETest"/>
+    <property name="surefire.test.class.path" value="C:\Users\Student\Documents\NetBeansProjects\Part2POE\target\test-classes;C:\Users\Student\Documents\NetBeansProjects\Part2POE\target\classes;C:\Users\Student\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.3\junit-jupiter-api-5.10.3.jar;C:\Users\Student\.m2\repository\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;C:\Users\Student\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Student\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.3\junit-jupiter-params-5.10.3.jar;C:\Users\Student\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.3\junit-jupiter-engine-5.10.3.jar;C:\Users\Student\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;C:\Users\Student\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Student"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Apache NetBeans\jdk"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Student\Documents\NetBeansProjects\Part2POE"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Student\AppData\Local\Temp\surefire17795053250556912089\surefirebooter-20260612235135991_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.1+8-LTS"/>
+    <property name="user.name" value="Student"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.1+8"/>
+    <property name="maven.ext.class.path" value="C:\Program Files\Apache NetBeans\java\maven-nblib\netbeans-eventspy.jar"/>
+    <property name="localRepository" value="C:\Users\Student\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\Student\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.1"/>
+    <property name="user.dir" value="C:\Users\Student\Documents\NetBeansProjects\Part2POE"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Apache NetBeans\jdk\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Users\Student\AppData\Local\Microsoft\WindowsApps;C:\Users\Student\AppData\Roaming\npm;C:\Users\Student\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Student\AppData\Local\GitHubDesktop\bin;C:\Users\Student\.dotnet\tools;C:\Users\Student\AppData\Roaming\npm;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.1+8-LTS"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="testMain" classname="com.mycompany.part2poe.Part2POETest" time="0.03">
+    <system-out><![CDATA[main
+Welcome to QuickChat.
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckMessageID" classname="com.mycompany.part2poe.Part2POETest" time="0.017">
+    <error message="Cannot invoke &quot;com.mycompany.part2poe.Part2POE.CheckMessageID()&quot; because &quot;instance&quot; is null" type="java.lang.NullPointerException"><![CDATA[java.lang.NullPointerException: Cannot invoke "com.mycompany.part2poe.Part2POE.CheckMessageID()" because "instance" is null
+	at com.mycompany.part2poe.Part2POETest.testCheckMessageID(Part2POETest.java:58)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+]]></error>
+    <system-out><![CDATA[CheckMessageID
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckreceiversPhoneNumber" classname="com.mycompany.part2poe.Part2POETest" time="0.005">
+    <error message="Cannot invoke &quot;com.mycompany.part2poe.Part2POE.checkreceiversPhoneNumber()&quot; because &quot;instance&quot; is null" type="java.lang.NullPointerException"><![CDATA[java.lang.NullPointerException: Cannot invoke "com.mycompany.part2poe.Part2POE.checkreceiversPhoneNumber()" because "instance" is null
+	at com.mycompany.part2poe.Part2POETest.testCheckreceiversPhoneNumber(Part2POETest.java:71)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+]]></error>
+    <system-out><![CDATA[checkreceiversPhoneNumber
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckLenghthOfMesaage" classname="com.mycompany.part2poe.Part2POETest" time="0.004">
+    <error message="Cannot invoke &quot;com.mycompany.part2poe.Part2POE.CheckLenghthOfMesaage()&quot; because &quot;instance&quot; is null" type="java.lang.NullPointerException"><![CDATA[java.lang.NullPointerException: Cannot invoke "com.mycompany.part2poe.Part2POE.CheckLenghthOfMesaage()" because "instance" is null
+	at com.mycompany.part2poe.Part2POETest.testCheckLenghthOfMesaage(Part2POETest.java:84)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+]]></error>
+    <system-out><![CDATA[CheckLenghthOfMesaage
+]]></system-out>
+  </testcase>
+  <testcase name="testCreateMessageHash" classname="com.mycompany.part2poe.Part2POETest" time="0.004">
+    <error message="Cannot invoke &quot;com.mycompany.part2poe.Part2POE.createMessageHash()&quot; because &quot;instance&quot; is null" type="java.lang.NullPointerException"><![CDATA[java.lang.NullPointerException: Cannot invoke "com.mycompany.part2poe.Part2POE.createMessageHash()" because "instance" is null
+	at com.mycompany.part2poe.Part2POETest.testCreateMessageHash(Part2POETest.java:97)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+]]></error>
+    <system-out><![CDATA[createMessageHash
+]]></system-out>
+  </testcase>
+  <testcase name="testTotalMessagesSent" classname="com.mycompany.part2poe.Part2POETest" time="0.003">
+    <error message="Cannot invoke &quot;com.mycompany.part2poe.Part2POE.totalMessagesSent(int)&quot; because &quot;instance&quot; is null" type="java.lang.NullPointerException"><![CDATA[java.lang.NullPointerException: Cannot invoke "com.mycompany.part2poe.Part2POE.totalMessagesSent(int)" because "instance" is null
+	at com.mycompany.part2poe.Part2POETest.testTotalMessagesSent(Part2POETest.java:140)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+]]></error>
+    <system-out><![CDATA[totalMessagesSent
+]]></system-out>
+  </testcase>
+  <testcase name="testPrintMesages" classname="com.mycompany.part2poe.Part2POETest" time="0.003">
+    <error message="Cannot invoke &quot;com.mycompany.part2poe.Part2POE.PrintMesages()&quot; because &quot;instance&quot; is null" type="java.lang.NullPointerException"><![CDATA[java.lang.NullPointerException: Cannot invoke "com.mycompany.part2poe.Part2POE.PrintMesages()" because "instance" is null
+	at com.mycompany.part2poe.Part2POETest.testPrintMesages(Part2POETest.java:126)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+]]></error>
+    <system-out><![CDATA[PrintMesages
+]]></system-out>
+  </testcase>
+  <testcase name="testSentMessages" classname="com.mycompany.part2poe.Part2POETest" time="0.003">
+    <error message="Cannot invoke &quot;com.mycompany.part2poe.Part2POE.sentMessages(int, int)&quot; because &quot;instance&quot; is null" type="java.lang.NullPointerException"><![CDATA[java.lang.NullPointerException: Cannot invoke "com.mycompany.part2poe.Part2POE.sentMessages(int, int)" because "instance" is null
+	at com.mycompany.part2poe.Part2POETest.testSentMessages(Part2POETest.java:112)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+]]></error>
+    <system-out><![CDATA[sentMessages
+]]></system-out>
+  </testcase>
+</testsuite>
